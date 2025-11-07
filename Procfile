@@ -1,0 +1,1 @@
+worker: python3 vipbot_table.py
